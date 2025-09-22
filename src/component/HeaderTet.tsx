@@ -1,8 +1,8 @@
 import { useState } from 'react'
 
 function HeaderText() {
-    const [count, setCount] = useState(0)
-    const [name, setName] = useState('CSMJU')
+    const [count] = useState(0)
+    const [name] = useState('CSMJU')
     const status = false; // true = เขียว, false = แดง
 
     return (
