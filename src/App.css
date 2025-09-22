@@ -1,42 +1,151 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  height: 100vh; /* ให้สูงเต็มจอ */
+  display: flex;
+  justify-content: center; /* จัดกึ่งกลางแนวนอน */
+  align-items: center;    /* จัดกึ่งกลางแนวตั้ง */
+}
+
+.app-container {
+  width: 100%;
+  max-width: 500px; /* กำหนดความกว้างสูงสุด */
+  padding: 20px;
+}
+
+
+/* Header */
+.header {
+  background: #1e88e5;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group select {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1e88e5;
+  box-shadow: 0 0 4px #90caf9;
+}
+
+/* ปุ่ม */
+.btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-add {
+  background: #43a047;
+  color: white;
+}
+
+.btn-del {
+  background: #e53935;
+  color: white;
+}
+
+.btn-calc {
+  background: #1e88e5;
+  color: white;
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* ตาราง */
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.course-table th,
+.course-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.course-table th {
+  background: #1e88e5;
+  color: white;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.course-table tr:nth-child(even) {
+  background: #f9f9f9;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.course-table tr:hover {
+  background: #f1f1f1;
 }
 
-.card {
-  padding: 2em;
+/* เกรด F */
+.grade-f {
+  color: red;
+  font-weight: bold;
 }
 
-.read-the-docs {
+/* GPA Result */
+.gpa-result {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #1565c0;
+  text-align: center;
+}
+
+/* No Data */
+.no-data {
   color: #888;
+  font-style: italic;
+  margin: 10px 0;
+}
+
+/* Footer */
+.footer {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
 }
